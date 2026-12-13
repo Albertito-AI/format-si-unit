@@ -1,0 +1,11 @@
+{
+  "project": "format-si-unit",
+  "sources": [
+    "README.md",
+    "format-mm.ts",
+    "parse-si-unit.ts",
+    "index.ts",
+    "get-si-prefix-multiplier.ts"
+  ],
+  "sample_query": "prefix multiplier"
+}
